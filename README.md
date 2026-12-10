@@ -4,7 +4,7 @@ Student Name: Aiden Vargas
 
 Project Description
 
-The project I created is a Java console application that works like a university Course Registration System. Students can view available courses, search for courses, register for courses, drop courses, and view their schedules. It can also sort courses and saving and loading registration information using .txt files. I used many programming concepts like inheritance, abstract classes, interfaces, polymorphism, ArrayLists, exception handling, and file input/output.
+I created a Java console program that works like a university Course Registration System. Students can view available courses, search for courses, register for courses, drop courses, and view their schedules. It can also sort courses, and save/load registration information using .txt files. I used many programming concepts like inheritance, abstract classes, interfaces, polymorphism, ArrayLists, exception handling, and file input/output.
 
 Compilation Instructions
 
